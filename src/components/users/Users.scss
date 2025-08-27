@@ -1,0 +1,116 @@
+@use "../../scss/variable" as v;
+
+.users {
+  margin:100px 0;
+
+
+  .title {
+    font-size: 32px;
+    font-weight: 700;
+    color: v.$py;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  &-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  &-card {
+    background: v.$th;
+    border-radius: 16px;
+    padding: 20px;
+    color: v.$sy;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &__name {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      line-height: 1.5;
+      color: v.$py;
+    }
+
+    &__username {
+      font-size: 14px;
+      color: v.$sy;
+      margin-bottom: 10px;
+    }
+
+    &__bio {
+      font-size: 15px;
+      line-height: 1.6;
+      color: v.$sy;
+      margin-bottom: 16px;
+    }
+
+    &__info {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 16px 0;
+
+      li {
+        font-size: 14px;
+        margin-bottom: 6px;
+        color: v.$sy;
+      }
+    }
+
+    &__hobbies {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+
+      span {
+        background: rgba(56, 189, 248, 0.15);
+        color: v.$py;
+        font-size: 12px;
+        padding: 4px 10px;
+        border-radius: 50px;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+@media (max-width: 990px) {
+  .users-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .users .title {
+    font-size: 28px;
+  }
+
+  .users-card__name {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .users-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .users .title {
+    font-size: 24px;
+  }
+
+  .users-card__name {
+    font-size: 16px;
+  }
+
+  .users-card__bio {
+    font-size: 14px;
+  }
+
+  .users-card__info li {
+    font-size: 13px;
+  }
+}
