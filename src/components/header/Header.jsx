@@ -19,7 +19,6 @@ const Header = () => {
             {isOpen ? <FiX size={28} /> : <FiMenu size={28} />}
           </div>
 
-          {/* Navbar lists */}
           <ul className={`navbar-lists ${isOpen ? "active" : ""}`}>
             <li>
               <a href="#users" onClick={() => setIsOpen(false)}>
